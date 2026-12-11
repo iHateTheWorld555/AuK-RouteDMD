@@ -617,9 +617,19 @@ Contributions are welcome — bug reports, documentation, tests, inference fixes
 
 ## Citation
 
-If you find AuK useful in your research, please cite our work:
+If you use this repository in your research, please cite Route-DMD and the AuK technical report.
 
 ```bibtex
+@misc{huo2026routedmddistributionmatchingdistillation,
+  title         = {Route-DMD: Distribution Matching Distillation with Task-Routed Mechanism for Speech Foundation Models},
+  author        = {Yanru Huo and Zhikang Niu and Wenming Tu and Junxi Liu and Tian Tan and Shan Yang and Yipeng Kang and Ziyang Ma and Xie Chen and Zilong Zheng},
+  year          = {2026},
+  eprint        = {2611.08011},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SD},
+  url           = {https://arxiv.org/abs/2611.08011}
+}
+
 @misc{ma2026auktechnicalreportopensource,
   title         = {AuK Technical Report: An Open-Source Foundational Model for Speech Generation and Editing},
   author        = {Ziyang Ma and Zhikang Niu and Wenming Tu and Tianrui Wang and Ruiqi Yan and Junxi Liu and Yanru Huo and Nickk Huang and Yang Liu and Qicong Xie and Zeyu Xie and Hui Wang and Haitao Li and Zixuan Jiang and Yalin Li and Jie Fang and Yifan Duan and Zeyue Tian and Guangzheng Li and Haina Zhu and Shuyi Wang and Jinwen Wang and Mingyu Cui and Tian Tan and Auden and Sen Liang and Steve Yves and Shan Yang and Liefeng Bo and Zilong Zheng and Kai Yu and Eng-Siong Chng and Xie Chen},
